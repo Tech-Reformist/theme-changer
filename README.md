@@ -1,4 +1,4 @@
-# myspin-themes
+#themes-changer
 
 Simple theme-pack selector for the MySpin Cinnamon spin (LMDE 7, Wayland).
 Click a card to switch GTK theme, icon theme, cursor theme, Cinnamon theme
