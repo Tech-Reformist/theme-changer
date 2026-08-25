@@ -1,0 +1,12 @@
+myspin-themes/
+├── Makefile
+├── README.md
+├── packs/                 # sample manifests
+│   ├── pack1.conf
+│   ├── pack2.conf
+│   └── pack3.conf
+└── src/
+    ├── main.c             # entry point
+    ├── app.h / app.c      # window, UI, GSettings logic
+    ├── packs.h / packs.c  # manifest parsing + loading
+    └── themes.h / themes.c# theme directory scanning
